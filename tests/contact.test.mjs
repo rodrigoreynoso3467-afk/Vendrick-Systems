@@ -28,3 +28,7 @@ test('blueprint registers every possible form field and honeypot',async()=>{
  for(const name of ['form-name','name','email','phone','company','description','topic','service','budget','tools','website'])assert.ok(html.includes('name="'+name+'"'),name);
  assert.ok(html.includes('netlify-honeypot="website"'));assert.ok(html.includes('data-netlify="true"'));
 });
+
+test('new website, profile and bundle selections pass inquiry validation',()=>{
+ for(const service of ['websites','google-business-profile','local-starter']) assert.ok(validateInquiry({...valid,service}));
+});

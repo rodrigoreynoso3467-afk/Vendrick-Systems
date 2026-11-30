@@ -53,7 +53,29 @@ export const services = [
     output:
       "A scoped application or integration, with setup and maintenance documentation.",
   },
+  {
+    slug: "websites",
+    title: "Business websites",
+    short: "A clear place to start a conversation.",
+    description: "Responsive websites that explain your services and give customers a straightforward way to get in touch.",
+    examples: ["Present your services and service area clearly", "Connect an inquiry form to your approved inbox", "Refresh a small site while retaining your business identity"],
+    output: "The agreed pages, a tested inquiry path, source and account handover, and usage instructions.",
+  },
+  {
+    slug: "google-business-profile",
+    title: "Google Business Profile",
+    short: "Accurate information. Clear ownership.",
+    description: "Setup guidance, approved information updates, and optional ongoing care for one eligible business profile.",
+    examples: ["Review hours, services, categories and contact links", "Organize authentic owner-supplied photos", "Prepare approved updates and review-response drafts"],
+    output: "An information audit, agreed edits where access permits, a change log, and owner guidance. Google controls verification and rankings.",
+  },
 ];
+
+export const inquiryServices = [
+  ...services,
+  { slug: "local-starter", title: "Website + Google Business Profile" },
+];
+
 export const steps = [
   {
     title: "Understand the work",

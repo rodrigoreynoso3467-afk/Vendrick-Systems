@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { Intro } from "@/components/ui";
-import { services } from "@/lib/content";
+import { inquiryServices } from "@/lib/content";
 import { ContactForm } from "@/components/contact-form";
 export const metadata: Metadata = {
   title: "Contact",
@@ -8,12 +8,12 @@ export const metadata: Metadata = {
 };
 export default async function Contact({searchParams}:{searchParams:Promise<{service?:string}>}) {
  const requested=(await searchParams).service;
- const selectedService=services.some(s=>s.slug===requested)?requested:undefined;
+ const selectedService=inquiryServices.some(s=>s.slug===requested)?requested:undefined;
   return (
     <>
       <Intro
         label="Start a conversation"
-        title="Tell us about a repetitive task."
+        title="Tell us about your project."
       >
         You don’t need a technical specification. Describe what happens today and what you’d like to improve.
       </Intro>
@@ -25,7 +25,7 @@ export default async function Contact({searchParams}:{searchParams:Promise<{serv
             today and what you would like to change.
           </p>
           <ol className="contact-steps">
-            <li>Share the workflow and your goals.</li>
+            <li>Share the website, profile or workflow and your goals.</li>
             <li>We review the fit and technical requirements.</li>
             <li>We discuss scope and an estimate if appropriate. No commitment to proceed.</li>
           </ol>

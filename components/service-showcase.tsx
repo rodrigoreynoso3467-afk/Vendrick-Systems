@@ -1,4 +1,5 @@
 import { services } from "@/lib/content";
+const workflowServices = services.filter(s => !["websites", "google-business-profile"].includes(s.slug));
 const labels = ["Automation", "Excel & CSV", "Reporting", "Custom software"];
 const stages = [
   ["Incoming files", "Validate & route", "Organized output"],
@@ -12,12 +13,12 @@ export function ServiceShowcase() {
     <div className="service-selector-shell">
       {labels.map((label,i)=><input key={label} className="service-choice" type="radio" name="capability" id={'capability-'+i} defaultChecked={i===0} aria-label={label} aria-controls={'service-panel-'+i}/>)}
       <div className="lab-selector" aria-hidden="true">{labels.map((label,i)=><label key={label} htmlFor={'capability-'+i}><span>0{i+1}</span>{label}<span aria-hidden="true">↗</span></label>)}</div>
-      {services.map((service,i)=><div id={'service-panel-'+i} className={'lab-stage service-panel service-panel-'+i} key={service.slug}>
+      {workflowServices.map((service,i)=><div id={'service-panel-'+i} className={'lab-stage service-panel service-panel-'+i} key={service.slug}>
         <div className="lab-copy"><span className="lab-index" aria-hidden="true">0{i+1}</span><p className="eyebrow">{labels[i]}</p><h3>{service.short}</h3><p>{service.description}</p><a className="button light" href={'/services#'+service.slug}>Explore this service <span aria-hidden="true">↗</span></a></div>
         <WorkflowVisual index={i}/>
       </div>)}
     </div>
-    <div className="mobile-lab">{services.map((service,i)=><article key={service.slug}><p className="eyebrow">0{i+1} / {labels[i]}</p><h3>{service.short}</h3><p>{service.description}</p><WorkflowVisual index={i}/><a className="text-link" href={'/services#'+service.slug}>Explore this service →</a></article>)}</div>
+    <div className="mobile-lab">{workflowServices.map((service,i)=><article key={service.slug}><p className="eyebrow">0{i+1} / {labels[i]}</p><h3>{service.short}</h3><p>{service.description}</p><WorkflowVisual index={i}/><a className="text-link" href={'/services#'+service.slug}>Explore this service →</a></article>)}</div>
   </section>;
 }
 function WorkflowVisual({index}:{index:number}) {

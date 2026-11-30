@@ -1,12 +1,12 @@
 "use client";
 import { useState } from "react";
-import { services } from "@/lib/content";
+import { inquiryServices } from "@/lib/content";
 import { budgets, validateInquiry } from "@/lib/inquiry";
 import { submitInquiry } from "@/lib/submit-inquiry";
 export function ContactForm({selectedService,topic="project",compact=false}:{compact?:boolean;selectedService?:string;topic?:"project"|"careers"|"investors"|"suppliers"}) {
  const project=topic==="project";
  const heading={project:'Project inquiry',careers:'Career expression of interest',investors:'Investor inquiry',suppliers:'Supplier introduction'}[topic];
- const prompt={project:'What task repeats, and what should work better?',careers:'Tell us about your skills and the work that interests you.',investors:'Introduce yourself and the conversation you have in mind.',suppliers:'What do you provide, and how might it fit Vendrick Systems?'}[topic];
+ const prompt={project:'What would you like customers or your team to be able to do?',careers:'Tell us about your skills and the work that interests you.',investors:'Introduce yourself and the conversation you have in mind.',suppliers:'What do you provide, and how might it fit Vendrick Systems?'}[topic];
   const [state, setState] = useState<"idle" | "sending" | "success" | "error">("idle");
   const [message, setMessage] = useState("");
   const enabled = process.env.NEXT_PUBLIC_CONTACT_ENABLED === "true";
@@ -62,7 +62,7 @@ export function ContactForm({selectedService,topic="project",compact=false}:{com
           />
         </label>
       </div>
-      {project&&!compact&&<label>Service of interest<select name="service" defaultValue={selectedService||"not-sure"}><option value="not-sure">Not sure yet</option>{services.map(s=><option key={s.slug} value={s.slug}>{s.title}</option>)}</select></label>}
+      {project&&<label>Service of interest<select name="service" defaultValue={selectedService||"not-sure"}><option value="not-sure">Not sure yet</option>{inquiryServices.map(s=><option key={s.slug} value={s.slug}>{s.title}</option>)}</select></label>}
       <label>Phone number <span>(optional)</span><input name="phone" type="tel" autoComplete="tel" maxLength={40}/></label>
       {!compact&&<label>
         Company <span>(optional)</span>
@@ -76,7 +76,7 @@ export function ContactForm({selectedService,topic="project",compact=false}:{com
           required
           minLength={20}
           maxLength={5000}
-          placeholder={project?"What happens today? How often? Which tools are involved, and what result would help?":topic==="careers"?"Your skills, interests, availability, and optional public portfolio or profile link. Please do not include identity documents or sensitive personal information.":"A brief introduction, relevant public links, and what you would like to discuss."}
+          placeholder={project?"Share your website or Business Profile link, or describe the workflow and the result you want.":topic==="careers"?"Your skills, interests, availability, and optional public portfolio or profile link. Please do not include identity documents or sensitive personal information.":"A brief introduction, relevant public links, and what you would like to discuss."}
         />
       </label>
       {project&&!compact&&<label>Current tools <span>(optional)</span><input name="tools" maxLength={200} placeholder="For example: Excel, QuickBooks, emailed CSV files"/></label>}
@@ -91,7 +91,7 @@ export function ContactForm({selectedService,topic="project",compact=false}:{com
           ))}
         </select>
       </label>:<input type="hidden" name="budget" value="Not sure yet"/>}
-      {(!project||compact)&&<input type="hidden" name="service" value="not-sure"/>}
+      {!project&&<input type="hidden" name="service" value="not-sure"/>}
       <div className="honeypot" aria-hidden="true">
         <label>
           Leave this field empty
