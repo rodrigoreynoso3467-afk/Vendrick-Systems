@@ -1,4 +1,4 @@
-import {services} from "./content.ts";
+import {inquiryServices} from "./content.ts";
 export const inquiryTopics = ["project", "careers", "investors", "suppliers"] as const;
 export const budgets = [
   "Under $500",
@@ -35,7 +35,7 @@ export function validateInquiry(input: unknown) {
     tools.length > 200 ||
     phone.length > 40 ||
     /[\r\n]/.test(phone) ||
-    (service !== "not-sure" && !services.some(s=>s.slug===service)) ||
+    (service !== "not-sure" && !inquiryServices.some(s=>s.slug===service)) ||
     description.length < 20 ||
     description.length > 5000 ||
     !budgets.includes(budget as (typeof budgets)[number]) ||

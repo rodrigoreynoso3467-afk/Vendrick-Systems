@@ -66,13 +66,15 @@ Forms documentation: https://docs.netlify.com/manage/forms/setup/ and https://op
 
 - Homepage: `app/page.tsx`
 - Services and process copy: `lib/content.ts`
+- Starting package prices and limits: `lib/offers.ts`
+- Acquisition workflow and channel scorecard: `docs/client-acquisition.md` and `docs/channel-metrics.csv`
 - Other pages: corresponding `app/<page>/page.tsx`
 - Colors and responsive styles: `app/globals.css`
 - Shared header/footer: `components/header.tsx` and `app/layout.tsx`
 - Contact fields: `components/contact-form.tsx` (update `public/__forms.html` and tests whenever a field changes)
 - Supplied logo: `public/images/vendrick-logo.png` (preserve the established V design)
 
-Commit changes to GitHub to trigger the connected Netlify build. Demonstrations use fictional data; do not describe them as completed client projects. No fixed prices, delivery dates or extra team availability are promised.
+Commit changes to GitHub to trigger the connected Netlify build. Demonstrations use fictional data; do not describe them as completed client projects. Published starting packages have explicit limits; a written quote confirms fit, eligibility and third-party costs. Do not promise extra team availability or unverified client results.
 
 ## Costs
 

@@ -3,15 +3,16 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import { Header } from "@/components/header";
 import "./globals.css";
+import "./packages.css";
 const origin = process.env.SITE_URL || "https://vendricksystems.com";
 export const metadata: Metadata = {
   metadataBase: new URL(origin),
   title: {
-    default: "Vendrick Systems — Business Automation & Software",
+    default: "Vendrick Systems — Websites, Business Profiles & Automation",
     template: "%s | Vendrick Systems",
   },
   description:
-    "Focused business automation, Excel and CSV processing, automated reporting, and custom software for practical business workflows.",
+    "Business websites, Google Business Profile services, spreadsheet automation and reporting tools for small service businesses.",
   openGraph: {
     type: "website",
     siteName: "Vendrick Systems",
@@ -37,10 +38,11 @@ export default function Layout({ children }: { children: React.ReactNode }) {
             <Link className="footer-brand" href="/">
               <span className="logo-window"><Image src="/images/vendrick-logo.png" alt="Vendrick Systems" width={2048} height={682} className="brand-image" /></span>
             </Link>
-            <p>Thoughtful software. Practical outcomes.</p>
+            <p>Websites, business profiles and practical automation.</p>
           </div>
           <div className="footer-links">
             <Link href="/services">Services</Link>
+            <a href="https://support.google.com/business/answer/7163406?hl=en">Working with a GBP third party</a>
             <Link href="/about">About</Link>
             <Link href="/contact">Contact</Link>
 
