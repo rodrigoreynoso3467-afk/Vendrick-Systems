@@ -2,6 +2,10 @@
 
 Updated November 30, 2026. This is a working process, not a promise of daily revenue. Rodrigo owns qualification and sales; technical feasibility and acceptance checks precede commitments. Existing CRM and outreach history remain authoritative.
 
+## Positioning and delivery standard
+
+Use `premium-client-standard.md` for the proposed buyer positioning, offer hierarchy, proposal checklist and delivery process. Lead with the $999 business website when appropriate; qualify smaller scopes individually. This is a process change to adopt, not evidence of conversion or a price increase.
+
 ## Offer and buyer
 
 Lead with one relevant deliverable: a $499 one-page website, $999 five-page site, $199 eligible Google Business Profile setup, $649 website/profile bundle, optional $149/month profile care, or a $500–$1,500 automation. Full limits appear on the service page. Do not offer every service in the first message.

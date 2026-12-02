@@ -83,14 +83,14 @@ export const steps = [
   },
   {
     title: "Define the scope",
-    text: "We agree on deliverables, technical feasibility, acceptance criteria, and an estimate before development.",
+    text: "We agree on deliverables, exclusions, technical feasibility, acceptance criteria, price and payment milestones before development.",
   },
   {
     title: "Build & validate",
-    text: "Implementation is checked against representative examples and reviewed with you.",
+    text: "We build the agreed scope, review it with you, and check representative inputs, expected outputs and key user paths.",
   },
   {
     title: "Hand over clearly",
-    text: "You receive the agreed deliverables, usage instructions, and a discussion of ongoing support.",
+    text: "You receive the agreed files, account or access handover, and usage instructions. Any ongoing support has a separate scope.",
   },
 ];

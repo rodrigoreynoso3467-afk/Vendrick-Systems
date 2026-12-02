@@ -9,11 +9,11 @@ export default function About() {
     <>
       <Intro
         label="About Vendrick Systems"
-        title="A small team. A direct relationship."
+        title="A direct relationship. A considered approach."
       >
-        Vendrick Systems is an early-stage software development and business
-        automation company focused on practical tools for everyday business
-        operations.
+        Vendrick Systems is a founder-led website development and business
+        automation company in Miami. We work on focused engagements with
+        clearly defined requirements, review points and handover.
       </Intro>
       <section className="section about-grid">
         <div>
@@ -37,9 +37,9 @@ export default function About() {
             business tools.
           </p>
           <p>
-            We are developing our first internal demonstration. As the company
-            grows, we will publish work only when it can be shown accurately and
-            responsibly.
+            Explore our working demonstrations to see how we approach spreadsheet
+            processing and reporting. These examples use fictional data; client
+            work will be shared only with permission.
           </p>
         </div>
       </section>
