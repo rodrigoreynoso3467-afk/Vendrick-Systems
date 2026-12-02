@@ -8,7 +8,7 @@ Use `premium-client-standard.md` for the proposed buyer positioning, offer hiera
 
 ## Offer and buyer
 
-Lead with one relevant deliverable: a $499 one-page website, $999 five-page site, $199 eligible Google Business Profile setup, $649 website/profile bundle, optional $149/month profile care, or a $500–$1,500 automation. Full limits appear on the service page. Do not offer every service in the first message.
+Lead with one relevant deliverable: a $499 one-page website, $999 five-page site, $199 eligible Google Business Profile setup, $649 website/profile bundle, optional $149/month profile care, or a custom-quoted automation engagement. Website and profile package limits appear on the service page. Automation scope and investment are agreed after technical review; there is no $1,500 ceiling. Do not offer every service in the first message.
 
 Website buyers: owner-led service firms with an observable broken inquiry path, missing service information or a stated website request. A dated visual style alone does not establish a commercial problem. Profile buyers: eligible local businesses whose authorized owner wants accurate public information. Automation buyers: an identifiable recurring file, report, quote, invoice or document workflow. Ask what software and automation already exist.
 
