@@ -12,7 +12,7 @@ export const metadata: Metadata = {
     template: "%s | Vendrick Systems",
   },
   description:
-    "Business websites, Google Business Profile services, spreadsheet automation and reporting tools for small service businesses.",
+    "Considered websites, business profile services and focused automation for established service businesses and specialist firms. Founder-led in Miami.",
   openGraph: {
     type: "website",
     siteName: "Vendrick Systems",
@@ -38,7 +38,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
             <Link className="footer-brand" href="/">
               <span className="logo-window"><Image src="/images/vendrick-logo.png" alt="Vendrick Systems" width={2048} height={682} className="brand-image" /></span>
             </Link>
-            <p>Websites, business profiles and practical automation.</p>
+            <p>Considered websites. Focused business systems.</p>
           </div>
           <div className="footer-links">
             <Link href="/services">Services</Link>
