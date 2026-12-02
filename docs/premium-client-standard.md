@@ -10,9 +10,15 @@ Prioritize businesses whose own work depends on reputation: specialist contracto
 
 ## Offer hierarchy
 
-Lead website discussions with the $999 business website: up to five pages, one design system, one inquiry form, basic metadata, two revision rounds and handover. The $499 one-page scope remains available when it fits. Smaller repairs receive a separate inspected scope and quote. Automation remains $500–$1,500 for one feasible workflow. All prices are USD; third-party costs and applicable taxes are separate. No price increase is authorized by this document.
+Lead website discussions with the $999 business website: up to five pages, one design system, one inquiry form, basic metadata, two revision rounds and handover. The $499 one-page scope remains available when it fits. Smaller repairs receive a separate inspected scope and quote. Automation and integrations are quoted individually, with no published $1,500 ceiling. Price reflects discovery, implementation, integration dependencies, validation, documentation, deployment and the agreed support scope. A small isolated task and a multi-system application require different estimates. Larger engagements may be phased and must pass a technical and capacity review before any commitment. All prices are USD; third-party costs and applicable taxes are separate. Existing quotations and submitted proposals retain their original terms unless a change is explicitly agreed.
 
 GBP remains a supporting service for eligible businesses. Do not promise verification, rankings, leads or sales. Owners retain control. No public price changes, domain/email purchases or outreach are performed by this document.
+
+## Automation pricing standard
+
+Establish the workflow, current software, sample inputs and outputs, users, volumes, data sensitivity, access requirements and acceptance criteria before quoting. Estimate the complete delivery cost, including engineering, project management, testing, third-party costs and uncertainty; check that the fixed price leaves an acceptable margin. Discuss the client’s expected value without inventing savings or promising returns.
+
+For uncertain integrations or larger systems, offer a separately scoped discovery engagement or initial phase when useful. Present deliverables, exclusions, dependencies, price and payment milestones in writing. Scope changes need approval and a revised estimate. Recurring hosting, monitoring or support is separately agreed. Premium positioning does not establish enterprise capacity; confirm staffing, reliability requirements and support responsibilities.
 
 ## Sales conversation
 
