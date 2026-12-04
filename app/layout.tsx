@@ -20,6 +20,7 @@ export const metadata: Metadata = {
     images: ["/social.png"],
   },
   twitter: { card: "summary_large_image", images: ["/social.png"] },
+  verification: { google: "UokjJ1GiDNSnI6qe64sFV62ioCWARTpOHG4Rm9SBhkU" },
   robots:
     process.env.SITE_INDEXABLE === "true"
       ? { index: true, follow: true }
