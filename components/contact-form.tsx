@@ -1,9 +1,9 @@
 "use client";
 import { useState } from "react";
 import { inquiryServices } from "@/lib/content";
-import { budgets, validateInquiry } from "@/lib/inquiry";
+import { budgets, normalizeInquirySource, validateInquiry } from "@/lib/inquiry";
 import { submitInquiry } from "@/lib/submit-inquiry";
-export function ContactForm({selectedService,topic="project",compact=false}:{compact?:boolean;selectedService?:string;topic?:"project"|"careers"|"investors"|"suppliers"}) {
+export function ContactForm({selectedService,topic="project",compact=false,source="website"}:{compact?:boolean;selectedService?:string;source?:string;topic?:"project"|"careers"|"investors"|"suppliers"}) {
  const project=topic==="project";
  const heading={project:'Project inquiry',careers:'Career expression of interest',investors:'Investor inquiry',suppliers:'Supplier introduction'}[topic];
  const prompt={project:'What would you like customers or your team to be able to do?',careers:'Tell us about your skills and the work that interests you.',investors:'Introduce yourself and the conversation you have in mind.',suppliers:'What do you provide, and how might it fit Vendrick Systems?'}[topic];
@@ -36,6 +36,7 @@ export function ContactForm({selectedService,topic="project",compact=false}:{com
   return (
     <form name="vendrick-inquiry" action="/__forms.html" method="POST" onSubmit={submit} className={"inquiry-form"+(compact?" compact-inquiry":"")}>
       <input type="hidden" name="form-name" value="vendrick-inquiry" />
+      <input type="hidden" name="source" value={normalizeInquirySource(source)} />
       <div className="form-heading">
         {!compact&&<h2>{heading}</h2>}<input type="hidden" name="topic" value={topic}/>
         <p>All fields required unless marked optional.</p>

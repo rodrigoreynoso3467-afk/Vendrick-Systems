@@ -1,5 +1,9 @@
 import {inquiryServices} from "./content.ts";
 export const inquiryTopics = ["project", "careers", "investors", "suppliers"] as const;
+export const inquirySources = ["website", "spreadsheet-service", "reporting-guide", "contra", "fiverr", "partner-referral", "community-demo"] as const;
+export function normalizeInquirySource(value: unknown) {
+  return typeof value === "string" && inquirySources.includes(value as (typeof inquirySources)[number]) ? value : "website";
+}
 export const budgets = [
   "Under $500",
   "$500–$1,000",
@@ -43,5 +47,6 @@ export function validateInquiry(input: unknown) {
     token.length > 4096
   )
     return null;
-  return { name, email, company, description, budget, token, service, tools, topic, phone };
+  const source = normalizeInquirySource(get("source"));
+  return { name, email, company, description, budget, token, service, tools, topic, phone, source };
 }

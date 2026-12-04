@@ -6,8 +6,9 @@ export const metadata: Metadata = {
   title: "Contact",
   alternates: { canonical: "/contact" },
 };
-export default async function Contact({searchParams}:{searchParams:Promise<{service?:string}>}) {
- const requested=(await searchParams).service;
+export default async function Contact({searchParams}:{searchParams:Promise<{service?:string;source?:string}>}) {
+ const query=await searchParams;
+ const requested=query.service;
  const selectedService=inquiryServices.some(s=>s.slug===requested)?requested:undefined;
   return (
     <>
@@ -20,6 +21,7 @@ export default async function Contact({searchParams}:{searchParams:Promise<{serv
       <section className="section contact-layout">
         <aside>
           <h2>A useful first step.</h2>
+          <p><a className="acquisition-phone" href="tel:+17863443865">Call Maximilian: 786-344-3865</a></p>
           <p>
             You don’t need a technical specification. Describe what happens
             today and what you would like to change.
@@ -34,7 +36,7 @@ export default async function Contact({searchParams}:{searchParams:Promise<{serv
             customer records.
           </div>
         </aside>
-        <ContactForm selectedService={selectedService} />
+        <ContactForm selectedService={selectedService} source={query.source} />
       </section>
     </>
   );

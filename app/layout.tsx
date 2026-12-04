@@ -4,6 +4,7 @@ import Image from "next/image";
 import { Header } from "@/components/header";
 import "./globals.css";
 import "./packages.css";
+import "./acquisition.css";
 const origin = process.env.SITE_URL || "https://vendricksystems.com";
 export const metadata: Metadata = {
   metadataBase: new URL(origin),
@@ -42,9 +43,12 @@ export default function Layout({ children }: { children: React.ReactNode }) {
           </div>
           <div className="footer-links">
             <Link href="/services">Services</Link>
+            <Link href="/excel-csv-automation">Excel & CSV automation</Link>
+            <Link href="/guides/recurring-spreadsheet-reports">Reporting guide</Link>
             <a href="https://support.google.com/business/answer/7163406?hl=en">Working with a GBP third party</a>
             <Link href="/about">About</Link>
             <Link href="/contact">Contact</Link>
+            <a href="tel:+17863443865">786-344-3865</a>
 
           </div>
           <nav className="company-footer-links" aria-label="Company information"><Link href="/careers">Careers</Link><Link href="/updates">Updates</Link><Link href="/privacy">Privacy policy</Link><Link href="/suppliers">Suppliers</Link><Link href="/investors">Investors</Link></nav>
